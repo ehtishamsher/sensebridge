@@ -1,0 +1,16 @@
+streamlit>=1.28.0
+openai-whisper
+gTTS
+transformers>=4.35.0
+torch>=2.0.0
+torchvision
+torchaudio
+Pillow>=10.0.0
+pytesseract
+sounddevice
+soundfile
+requests
+python-dotenv
+numpy
+opencv-python
+pydub
