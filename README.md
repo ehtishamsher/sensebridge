@@ -62,9 +62,9 @@ SenseBridge is an AI-powered accessibility tool that acts as a **sensory bridge*
 - Supports JPG, PNG, WEBP, BMP formats
 
 ### 🎨 Text to Image
-- Generate realistic images from text descriptions
+- Generate images from text descriptions
 - 5 art styles: Realistic, Cartoon, Oil Painting, Sketch, Digital Art
-- Powered by **Pollinations AI** — no API key required
+- Powered by **Pollinations AI** — completely free, no API key required
 - Download generated images as PNG
 
 ### 🔄 Smart Flow Pipeline
@@ -111,12 +111,12 @@ SenseBridge is an AI-powered accessibility tool that acts as a **sensory bridge*
 ## 🛠️ Tech Stack
 
 ### AI Models
-| Model | Task | Source |
+| Model | Task | Cost |
 |---|---|---|
-| OpenAI Whisper (base) | Speech Recognition | Local / CPU |
-| Salesforce BLIP | Image Captioning | HuggingFace |
-| Google Tesseract v5 | OCR Text Extraction | Local |
-| Pollinations AI | Image Generation | Free API |
+| OpenAI Whisper (base) | Speech Recognition | Free / Local |
+| Salesforce BLIP | Image Captioning | Free / Local |
+| Google Tesseract v5 | OCR Text Extraction | Free / Local |
+| Pollinations AI | Image Generation | Free API / No key needed |
 | Google gTTS | Text to Speech | Free API |
 
 ### Frameworks & Libraries
@@ -129,7 +129,6 @@ torch>=2.0.0            — Deep learning backend
 Pillow>=10.0.0          — Image processing
 pytesseract             — OCR wrapper
 requests                — API calls
-python-dotenv           — Environment variables
 numpy                   — Numerical computing
 opencv-python           — Computer vision
 ```
@@ -168,11 +167,12 @@ SenseBridge/
 │   ├── audio/              ← Auto-created: generated audio files
 │   └── images/             ← Auto-created: generated images
 │
-├── .env                    ← Environment variables (not in git)
 ├── .gitignore              ← Git ignore rules
 ├── requirements.txt        ← Python dependencies
 └── README.md               ← This file
 ```
+
+> ✅ No `.env` file needed — all APIs are completely free with no keys required.
 
 ---
 
@@ -181,7 +181,7 @@ SenseBridge/
 ### Prerequisites
 - Python 3.9 or higher
 - Windows 10/11
-- Internet connection (for gTTS and Pollinations API)
+- Internet connection (for gTTS and Pollinations AI)
 
 ### Step 1 — Install System Tools
 
@@ -198,8 +198,8 @@ SenseBridge/
 
 ### Step 2 — Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/SenseBridge.git
-cd SenseBridge
+git clone https://github.com/ehtishamsher/sensebridge.git
+cd sensebridge
 ```
 
 ### Step 3 — Create Virtual Environment
@@ -213,11 +213,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### Step 5 — Environment Setup
-Create a `.env` file in the root directory:
-```
-HUGGINGFACE_API_TOKEN=your_token_here
-```
+> ⚠️ PyTorch is ~2GB. Ensure good internet connection before running.
 
 ---
 
@@ -261,34 +257,16 @@ t2i_history   — prompt, image_path, timestamp
 | Torch install fails | `pip install torch --index-url https://download.pytorch.org/whl/cpu` |
 | BLIP slow first load | Normal — downloads 990MB model once, cached after |
 | Image generation timeout | Free API rate limit — wait 10 seconds and retry |
-| `.env` not loading | Ensure no quotes around token value |
 
 ---
 
-## 👨‍💻 Team
-
-| Name | Role |
-|---|---|
-| [Your Name] | AI/ML Developer |
-| [Team Member] | Frontend & Integration |
-| [Team Member] | Documentation & Testing |
-
-**Supervisor:** [Supervisor Name]  
-**Institution:** [Your University]  
-**Year:** 2024–2025
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
 
 <div align="center">
 
 **Built with ❤️ for accessibility and inclusion**
 
 ⭐ Star this repo if you found it helpful!
+
+[GitHub](https://github.com/ehtishamsher/sensebridge)
 
 </div>
