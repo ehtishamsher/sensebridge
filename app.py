@@ -92,7 +92,7 @@ st.divider()
 
 # ── Sidebar ───────────────────────────────────────────────
 with st.sidebar:
-    st.image("https://via.placeholder.com/200x60?text=SenseBridge", width=200)
+    st.image("assets/logo.png", width=200)
     st.markdown("---")
     st.markdown("### 📌 About")
     st.info(
